@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rummy Night | Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="scoreboard-page">
+    <main class="scoreboard-shell">
+        <header class="scoreboard-header">
+            <div>
+                <p class="eyebrow">RUMMY NIGHT</p>
+                <h1>Scoreboard</h1>
+                <p class="subtitle">
+                    Track every round. Settle up at the end.
+                </p>
+            </div>
+
+            <div class="brand-mark small-mark">♠</div>
+        </header>
+
+        <section class="game-info-card">
+            <p class="info-label">GAME DETAILS</p>
+            <p id="gameInfo"></p>
+        </section>
+
+        <div class="table-container">
+            <table id="scoreTable">
+                <thead></thead>
+                <tbody></tbody>
+                <tfoot></tfoot>
+            </table>
+        </div>
+
+        <button
+            class="primary-button final-button"
+            id="finalButton"
+            type="button"
+        >
+            Final settlement <span>→</span>
+        </button>
+
+        <div id="finalSettlement"></div>
+    </main>
+
+    <script src="p3.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rummy Night | Game Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="page-header">
+            <div class="brand-mark">♠</div>
+            <p class="eyebrow">RUMMY NIGHT</p>
+            <h1>Set up your game</h1>
+            <p class="subtitle">A few details, then let the game begin.</p>
+        </header>
+
+        <form action="p2.html" target="_self" class="settings-card">
+            <div class="section-heading">
+                <span class="step-number">01</span>
+                <div>
+                    <h2>Game settings</h2>
+                    <p>Choose players and scoring values.</p>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="num">Number of players</label>
+                <input
+                    type="number"
+                    name="students"
+                    id="num"
+                    min="1"
+                    placeholder="Enter player count"
+                    required
+                >
+            </div>
+
+            <div class="field-grid">
+                <div class="field">
+                    <label for="rValue">R</label>
+                    <input
+                        type="number"
+                        name="R"
+                        id="rValue"
+                        placeholder="R value"
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="fValue">F</label>
+                    <input
+                        type="number"
+                        name="F"
+                        id="fValue"
+                        placeholder="F value"
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="dValue">D</label>
+                    <input
+                        type="number"
+                        name="D"
+                        id="dValue"
+                        placeholder="D value"
+                    >
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Player names</label>
+                <p class="field-hint">
+                    Player name fields can appear here when your
+                    settings script generates them.
+                </p>
+                <div id="players"></div>
+            </div>
+
+            <div class="field-grid">
+                <div class="field">
+                    <label for="rounds">Number of rounds</label>
+                    <input
+                        type="number"
+                        name="rounds"
+                        id="rounds"
+                        min="1"
+                        placeholder="e.g. 5"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="pointValue">Point value (₹)</label>
+                    <input
+                        type="number"
+                        name="pointValue"
+                        id="pointValue"
+                        min="1"
+                        value="1"
+                        required
+                    >
+                </div>
+            </div>
+
+            <button type="submit" class="primary-button">
+                Continue to players <span>→</span>
+            </button>
+        </form>
+
+        <p class="page-footnote">
+            Your game. Your table. Keep the scores.
+        </p>
+    </main>
+</body>
+</html>
